@@ -272,8 +272,8 @@ div.e1rw0b1u4 {
 # ==========================================================
 
 BASE_DIR = Path(__file__).parent
-MODEL_PATH = BASE_DIR / "models" / "model_risiko_v1.joblib"
-SCALER_PATH = BASE_DIR / "models" / "scaler_risiko_v1.joblib"
+MODEL_PATH = BASE_DIR / "model_risiko_v1.joblib"
+SCALER_PATH = BASE_DIR / "scaler_risiko_v1.joblib"
 
 MODEL_RMSE = 4.25
 DRIFT_THRESHOLD = 2.0
